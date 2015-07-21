@@ -1,0 +1,1 @@
+# CoffeeAuth Design Doc
